@@ -16,6 +16,7 @@
 ---
 ### Documents.CopyElementsFromDocument
 > ![](https://github.com/johnpierson/RhythmForDynamo/blob/master/!Documentation/Nodes/Documents/CopyElementsFromDocument.jpg)
+![](https://github.com/johnpierson/RhythmForDynamo/blob/master/!Documentation/Nodes/Documents/Document.CopyElementsFromDocument-Example.png)
 > #### Description:
 > This node will copy the given elements from the given document into the active document.
 > #### Inputs:
