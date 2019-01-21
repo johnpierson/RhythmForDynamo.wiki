@@ -1,7 +1,7 @@
 ## Rhythm Node Index
 * ## Revit
     * ### Application
-        * [https://github.com/johnpierson/RhythmForDynamo/wiki/Applications](Applications)
+        * [Applications](https://github.com/johnpierson/RhythmForDynamo/wiki/Applications)
         * Documents
     * ### Collector
         * Collector
