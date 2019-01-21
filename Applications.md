@@ -12,3 +12,14 @@
 >#### Outputs:
 > result : result
 ---
+### Applications.OpenDocumentFile
+> ![](https://github.com/johnpierson/RhythmForDynamo/blob/master/!Documentation/Nodes/Application/Application.OpenDocumentFile.png)
+> #### Inputs:
+>filePath : string
+>
+>audit : bool (default = false)
+>
+>detachFromCentral : bool (default = false)
+>#### Outputs:
+> Document : Autodesk.Revit.DB.Document
+---
