@@ -1,16 +1,7 @@
 # Revit
->Application
->>Applications
->>Document
 
-<details><summary>CLICK ME</summary>
+<details><summary>Application</summary>
 <p>
-
-#### yes, even hidden code blocks!
-
-```python
-print("hello world!")
-```
-
+* Applications
 </p>
 </details>
