@@ -2,7 +2,7 @@
 * ## Revit
     * ### Application
         * [Applications](https://github.com/johnpierson/RhythmForDynamo/wiki/Applications)
-        * Documents
+        * [Documents](https://github.com/johnpierson/RhythmForDynamo/wiki/Documents)
     * ### Collector
         * Collector
     * ### ElementFilter
